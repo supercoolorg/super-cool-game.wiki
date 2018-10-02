@@ -30,6 +30,8 @@ When placing a block, it will be ready after a short timer (3-7s), but it won't 
 
 Blocks can have different functions: they can heal, provide access to greater heights (ladders, trampolines), unlock new abilities or improve already unlocked ones, deal damage to players or enemy structures, and spawn minions that will help your team secure the win or gather resource.
 
+When a block is **destroyed**, the blocks on the same column about it will slide down like in Tetris.
+
 ### Players and Characters
 
 Each player has to choose a character with unique abilities. Characters are divided in classes, but not in strict roles.
